@@ -8,7 +8,7 @@
 
 2.1.2 – Processo de Negócio
 
-2.2  Visão - informação
+2.2  [[https://github.com/leorosendo/ParkPass/wiki/2.2-VIS%C3%83O-INFORMA%C3%87%C3%83O][Visão - Informação]]
 
 2.3  Visão – Computação
 
