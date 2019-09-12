@@ -2,7 +2,7 @@
 
 2.VISÃO
 
-2.1 Visão – Empresa
+2.1 [[https://github.com/leorosendo/ParkPass/wiki/2.1-VIS%C3%83O-EMPRESA][Visão - Empresa]]
 
 2.1.1 – Estrutura Organizacional
 
