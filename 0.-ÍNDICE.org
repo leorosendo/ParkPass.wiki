@@ -10,7 +10,7 @@
 
 2.2  [[https://github.com/leorosendo/ParkPass/wiki/2.2-VIS%C3%83O-INFORMA%C3%87%C3%83O][Visão - Informação]]
 
-2.3  Visão – Computação
+2.3  [[https://github.com/leorosendo/ParkPass/wiki/2.3-VIS%C3%83O-COMPUTA%C3%87%C3%83O][Visão - Computação]]
 
 2.4  Visão – Infraestrutura
 
