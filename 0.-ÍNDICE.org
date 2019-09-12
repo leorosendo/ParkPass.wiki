@@ -1,4 +1,4 @@
-1.OBJETIVO[[https://github.com/leorosendo/ParkPass/wiki/1.-OBJETIVO]]
+1.[[https://github.com/leorosendo/ParkPass/wiki/1.-OBJETIVO][OBJETIVO]]
 
 2.VISÃO
 
