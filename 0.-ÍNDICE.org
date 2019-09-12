@@ -1,15 +1,29 @@
-OBJETIVO
-VISÃO
+1.OBJETIVO
+
+2.VISÃO
+
 2.1 Visão – Empresa
+
 2.1.1 – Estrutura Organizacional
+
 2.1.2 – Processo de Negócio
-2.2 Visão - informação
-2.3 Visão – Computação
-2.4 Visão – Infraestrutura
-2.5 Visão – Tecnologia
-REQUISITOS DE SOFTWARE
+
+2.2  Visão - informação
+
+2.3  Visão – Computação
+
+2.4  Visão – Infraestrutura
+
+2.5  Visão – Tecnologia
+
+3.   REQUISITOS DE SOFTWARE
+
 3.1 Funções do Software
+
 3.2 Interfaces de Usuário
+
 3.3 Interfaces Externas do Software
-Produtos que serão entregues
-Referências
+
+4.Produtos que serão entregues
+
+5.Referências
