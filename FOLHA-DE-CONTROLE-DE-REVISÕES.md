@@ -1,4 +1,4 @@
-NÚMERO DA REVISÃO.............................DATA DE EMISSÃO.............................REGISTRO DE MODIFICAÇÕES
+NÚMERO DA REVISÃO.........DATA DE EMISSÃO.........REGISTRO DE MODIFICAÇÕES
 ***
 01
 ***
