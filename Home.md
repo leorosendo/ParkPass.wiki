@@ -6,7 +6,7 @@ Autores:
 
 Gabriel Pereira Stolze - 31808484 
 
-Leonardo Rosendo - 
+Leonardo Rosendo - 41814819
 
 Luiz Guilherme Genuino - 31898289
 
