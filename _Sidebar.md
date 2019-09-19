@@ -1,1 +1,0 @@
-![](https://github.com/leorosendo/ParkPass/blob/IMAGENS/autores.png?raw=true)
